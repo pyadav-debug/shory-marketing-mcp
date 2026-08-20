@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shory-ai-marketplace",
+  "description": "Private Shory AI plugins for marketing, analytics, and growth workflows.",
+  "owner": {
+    "name": "Shory",
+    "email": "pyadav@first.tech"
+  },
+  "plugins": [
+    {
+      "name": "shory-marketing-analyst",
+      "description": "Analyze Shory marketing performance across Meta Ads, Google Ads, GA4, and campaign data.",
+      "path": "./plugins/shory-marketing-analyst"
+    }
+  ]
+}

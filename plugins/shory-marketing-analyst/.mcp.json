@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "shory-marketing-mcp": {
+      "command": "node",
+      "args": [
+        "../../server.js"
+      ]
+    }
+  }
+}
